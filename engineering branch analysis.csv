@@ -1,0 +1,14 @@
+Course_Name,Total_colleges,Public_colleges,Private_colleges,public+private,Avg_Salary,Highest_Salary
+Computer Sc.,3913,494,3374,45,15,51
+Electrical ,2967,389,2501,17,4.4,8.4
+Mechanical,6420,1274,4747,151,4.3,8.9
+Biomedical,318,76,240,2,3.3,37
+Civil,5800,1334,4234,232,4.6,7.3
+Chemical,550,220,325,5,5.1,9.5
+Petroleum,150,35,105,10,12.1,25
+Automobile,1150,188,859,46,3.3,7
+Marine,72,15,51,6,12.4,28
+Environmental,321,113,202,6,4.4,10
+Robotic,174,12,162,,4,8.5
+Architectural,1059,156,643,16,6,35.5
+Mining,110,33,74,3,5.5,11
